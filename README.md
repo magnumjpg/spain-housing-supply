@@ -395,7 +395,7 @@ Process documentation, in the order a skeptical reader should read it:
 | `METHOD.md` | Specifications, controls, what was tried and discarded |
 | `LIMITATIONS.md` | Ten threats to the Spanish core, plus a separate section on the comparison |
 | `DECISIONS.md` | Every choice, including the reframing after the hypothesis failed |
-| `RED_TEAM.md` | Methodological robustness checks, sensitivity analysis, and empirical boundary conditions |
+| `ROBUSTNESS.md` | Methodological robustness checks, sensitivity analysis, and empirical boundary conditions |
 | `ANALYSIS_LOG.md` | Chronological record of what broke and what changed |
 
 ## 12. Figures
