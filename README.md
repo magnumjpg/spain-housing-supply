@@ -2,7 +2,7 @@
 
 *Spain's planned-but-unbuilt housing pipeline, 431 municipalities, 2010-2025.*
 
-[![CI](https://github.com/magnumjpg/spain-housing-supply/actions/workflows/ci.yml/badge.svg)](https://github.com/magnumjpg/spain-housing-supply/actions/workflows/ci.yml) [![tests](https://img.shields.io/badge/tests-41%20passed-brightgreen)](https://github.com/magnumjpg/spain-housing-supply/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/) [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Data](https://img.shields.io/badge/data-official%20public%20sources-informational)](DATA.md)
+[![CI](https://github.com/magnumjpg/spain-housing-supply/actions/workflows/ci.yml/badge.svg)](https://github.com/magnumjpg/spain-housing-supply/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11+-1E3A5F?style=flat-square) [![License](https://img.shields.io/badge/license-MIT-64748B?style=flat-square)](LICENSE) [![Data](https://img.shields.io/badge/data-official%20public%20sources-4A5568?style=flat-square)](DATA.md)
 
 **English** · [Español](#resumen-en-español) · [Data](DATA.md) · [Method](METHOD.md) · [Limitations](LIMITATIONS.md) · [Decisions](DECISIONS.md)
 
@@ -371,19 +371,20 @@ redraws the figures. The pipeline works offline after the first run.
 
 ## 11. Files
 
-```
-src/config.py               paths, indicators, country maps
-src/download_data.py        downloads + sha256 manifest
-src/build_panel.py          parses INE, maps codes, builds panel and cross-section
-src/analysis.py             descriptives, regressions, results.json
-src/comparative.py          OECD/Eurostat comparison tables
-src/figures.py              seven Spanish figures
-src/figures_comparative.py  three comparative figures
-src/run_all.py              one command
-tests/test_pipeline.py      Spanish-core invariants
-tests/test_comparative.py   comparative-chapter invariants
-outputs/results.json        headline numbers in this README
-outputs/figures/            ten figures
+```text
+spain-housing-supply/
+  src/config.py               paths, indicators, country maps
+  src/download_data.py        downloads + sha256 manifest
+  src/build_panel.py          parses INE, maps codes, builds panel and cross-section
+  src/analysis.py             descriptives, regressions, results.json
+  src/comparative.py          OECD/Eurostat comparison tables
+  src/figures.py              seven Spanish figures
+  src/figures_comparative.py  three comparative figures
+  src/run_all.py              one command
+  tests/test_pipeline.py      Spanish-core invariants
+  tests/test_comparative.py   comparative-chapter invariants
+  outputs/results.json        headline numbers in this README
+  outputs/figures/            ten figures
 ```
 
 Process documentation, in the order a skeptical reader should read it:
@@ -418,7 +419,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Author
 
-Jaime Pérez. [GitHub](https://github.com/magnumjpg) · [LinkedIn](https://www.linkedin.com/in/jaime-p%C3%A9rez-656919237/) · [jaimeperezgms@gmail.com](mailto:jaimeperezgms@gmail.com)
+Jaime Pérez · [GitHub](https://github.com/magnumjpg) · [LinkedIn](https://www.linkedin.com/in/jaime-p%C3%A9rez-656919237/) · [jaimeperezgms@gmail.com](mailto:jaimeperezgms@gmail.com)
 
 ---
 
